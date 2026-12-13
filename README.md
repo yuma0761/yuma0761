@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**yuma0761/yuma0761** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 自己紹介
 
-Here are some ideas to get you started:
+大阪工業大学 情報科学部 情報メディア学科
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 制作物
+
+### 動き出す写真展
+
+5人チームで制作した体験型アプリケーションです。
+LINEで送信された写真を取り込み、機械学習による処理を行い、Unity上で展示します。
+
+**使用技術**
+
+Python、C#、Unity、Flask、LINE Messaging API、ngrok
+
+**担当内容**
+
+- チームリーダー・進行管理
+- LINE連携機能の実装
+- システムの起動・終了処理の自動化
+- UIデザイン
+
+**リポジトリ**
+
+[ソースコード・開発履歴](https://github.com/haru898989/Monday_Group/tree/develop)
